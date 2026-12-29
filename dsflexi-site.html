@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My FlexiFunnels Consultancy · Deshveer Singh</title>
+    <meta name="description" content="Courses, ebooks and blogs that teach real skills, created by Deshveer Singh. 5+ years creating and selling digital products online." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/deshveers/DS@main/hark.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/deshveers/DS@main/hark-hero.css" />
+    <style>
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+      .x-lift > div {
+        transition: transform var(--dur-quick) var(--ease-out), box-shadow var(--dur-quick) var(--ease-out);
+      }
+      @media (hover: hover) {
+        .x-lift > div:hover { transform: translateY(-3px); box-shadow: var(--hark-shadow); }
+      }
+      .x-num { font: var(--type-label); color: var(--text-secondary); margin-bottom: 14px; }
+      .x-lift > div > .btn { margin-top: 16px; }
+      .x-lift > div .x-price { font: var(--type-heading); margin: 6px 0 4px; }
+
+      .x-reveal { opacity: 0; transform: translateY(18px); transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out); }
+      .x-reveal.is-in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) { .x-reveal { opacity: 1; transform: none; transition: none; } }
+
+      .x-policies { display: grid; gap: 10px; }
+      .x-policy {
+        border-radius: var(--r-m);
+        background: var(--fill-tertiary);
+        scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 72px);
+      }
+      .x-policy > summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: var(--tap);
+        padding: 16px 24px;
+        font: var(--type-heading);
+        border-radius: var(--r-m);
+      }
+      .x-policy > summary::-webkit-details-marker { display: none; }
+      .x-policy > summary::after {
+        content: "+";
+        font: var(--type-heading);
+        color: var(--text-secondary);
+        transition: transform var(--dur-quick) var(--ease-out);
+      }
+      .x-policy[open] > summary::after { transform: rotate(45deg); }
+      .x-policy > summary:focus-visible { outline: 2px solid var(--stroke-primary); outline-offset: 2px; }
+      .x-policy__body { padding: 0 24px 24px; max-width: 72ch; }
+      .x-policy__body h4 { font: var(--type-label); font-weight: var(--weight-medium); margin: 18px 0 4px; }
+      .x-policy__body p, .x-policy__body li { font: var(--type-body); color: var(--text-secondary); }
+      .x-policy__body p + p { margin-top: 8px; }
+      .x-policy__body ul { margin: 6px 0 0; padding-left: 20px; }
+      .x-policy__body li + li { margin-top: 4px; }
+      @media (max-width: 599px) { .x-policy > summary { padding: 14px 18px; } .x-policy__body { padding: 0 18px 18px; } }
+
+      .x-footlinks { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="https://cdn.jsdelivr.net/gh/deshveers/DS@main/dsflexi-hero.jpg" alt="A multilayer farm at golden hour, with a laptop and an ebook on a wooden desk" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Deshveer Singh · Bharatpur, India</p>
+            <h1>MY FLEXIFUNNELS CONSULTANCY</h1>
+            <p class="hero__sub">Courses, ebooks and blogs that teach real skills — created by Deshveer Singh.</p>
+            <p class="hero__meta">5+ years creating and selling digital products online.</p>
+            <div class="links">
+              <a class="btn" href="https://dsdigitalstudios.gumroad.com" target="_blank" rel="noopener">Visit the Store</a>
+              <a class="btn" href="mailto:supportdsflexi@gmail.com">Email Me</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="about" data-nav="About">
+          <div class="head x-reveal">
+            <p class="head__eyebrow">About Deshveer Singh</p>
+            <h2>Practical, beginner-friendly learning, in Hindi and English.</h2>
+            <p class="head__sub">Course creator, ebook author and blog writer.</p>
+          </div>
+          <div class="prose x-reveal">
+            <p>Deshveer Singh is a course creator, ebook author and blog writer based in Bharatpur, Rajasthan, India.</p>
+            <p>For more than 5 years he has researched, written and sold digital learning products online, and used digital marketing (funnels, email, social media and content) to reach learners. He writes in Hindi and English for practical, beginner-friendly learning.</p>
+          </div>
+        </section>
+
+        <section class="section" id="work">
+          <div class="head x-reveal">
+            <p class="head__eyebrow">What I do</p>
+            <h2>Four ways to learn, or to build your own.</h2>
+          </div>
+          <div class="cards x-lift x-reveal">
+            <div>
+              <h3>Online Courses</h3>
+              <p>Structured video and step-by-step training.</p>
+            </div>
+            <div>
+              <h3>Ebooks &amp; Guides</h3>
+              <p>Practical Hindi and English ebooks, planners and printables.</p>
+            </div>
+            <div>
+              <h3>Blogs &amp; Content</h3>
+              <p>Articles and short videos that teach before you buy.</p>
+            </div>
+            <div>
+              <h3>Digital Marketing Consultancy</h3>
+              <p>Help with sales funnels, landing pages and email marketing for course creators.</p>
+              <a class="btn" href="mailto:supportdsflexi@gmail.com">Email Me</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="niches" data-nav="Niches">
+          <div class="head x-reveal">
+            <p class="head__eyebrow">Niches of experience</p>
+            <h2>Five subjects, researched and taught first-hand.</h2>
+          </div>
+          <div class="cards x-lift x-reveal">
+            <div>
+              <p class="x-num">01</p>
+              <h3>Multilayer Farming</h3>
+              <p>Growing several crops in layers on the same land; terrace and kitchen gardening in Hindi.</p>
+            </div>
+            <div>
+              <p class="x-num">02</p>
+              <h3>Affiliate Marketing</h3>
+              <p>Promoting digital products ethically through funnels and content.</p>
+            </div>
+            <div>
+              <p class="x-num">03</p>
+              <h3>Spiritual Sciences</h3>
+              <p>Devotional and spiritual guides such as stotra and anushthan guides.</p>
+            </div>
+            <div>
+              <p class="x-num">04</p>
+              <h3>Event Management</h3>
+              <p>Training on planning and running social events.</p>
+            </div>
+            <div>
+              <p class="x-num">05</p>
+              <h3>Other Niches</h3>
+              <p>Student exam preparation, planners, goal setting and more.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="products" data-nav="Products">
+          <div class="head x-reveal">
+            <p class="head__eyebrow">Featured products</p>
+            <h2>Start with a guide, two of them free.</h2>
+            <p class="head__sub">Delivered instantly by email through Gumroad.</p>
+          </div>
+          <div class="cards x-lift x-reveal">
+            <div>
+              <p class="x-num">Hindi ebook</p>
+              <h3 lang="hi">छत पर किचन गार्डन</h3>
+              <p>Terrace kitchen garden ebook.</p>
+              <p class="x-price">₹249</p>
+              <a class="btn" href="https://dsdigitalstudios.gumroad.com/l/terrace-garden-hindi" target="_blank" rel="noopener">Get the ebook</a>
+            </div>
+            <div>
+              <p class="x-num">Hindi calendar</p>
+              <h3 lang="hi">कब क्या बोएँ? बुवाई कैलेंडर</h3>
+              <p>Sowing calendar: what to sow, and when.</p>
+              <p class="x-price">Free</p>
+              <a class="btn" href="https://dsdigitalstudios.gumroad.com/l/buvai-calendar" target="_blank" rel="noopener">Get the calendar</a>
+            </div>
+            <div>
+              <p class="x-num">Printable</p>
+              <h3>My 2027 Goals</h3>
+              <p>A printable for setting and tracking your goals.</p>
+              <p class="x-price">Free</p>
+              <a class="btn" href="https://dsdigitalstudios.gumroad.com/l/2027-goals" target="_blank" rel="noopener">Get the printable</a>
+            </div>
+            <div>
+              <p class="x-num">The store</p>
+              <h3>See all products</h3>
+              <p>Every course, ebook, planner and printable in one place.</p>
+              <a class="btn" href="https://dsdigitalstudios.gumroad.com" target="_blank" rel="noopener">Visit the Store</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="how">
+          <div class="head x-reveal">
+            <p class="head__eyebrow">How it works</p>
+            <h2>Three steps from choosing to learning.</h2>
+          </div>
+          <div class="steps x-reveal">
+            <article class="step">
+              <div class="step__intro"><p class="step__num">01</p><p class="step__eyebrow">Choose</p></div>
+              <div><h3>Choose a course or ebook.</h3></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">02</p><p class="step__eyebrow">Pay</p></div>
+              <div><h3>Pay securely online and get instant digital access by email.</h3></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">03</p><p class="step__eyebrow">Learn</p></div>
+              <div><h3>Learn at your own pace; email for help anytime.</h3></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="contact" data-nav="Contact">
+          <div class="head x-reveal">
+            <p class="head__eyebrow">Contact</p>
+            <h2>For consultancy or product help, email is the way in.</h2>
+          </div>
+          <div class="pair x-reveal">
+            <div class="cards">
+              <div>
+                <h3>Deshveer Singh</h3>
+                <ul>
+                  <li>MY FLEXIFUNNELS CONSULTANCY</li>
+                  <li>Bharatpur, Rajasthan, India</li>
+                  <li>Email: <a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a></li>
+                  <li>Website: <a class="link" href="https://dsflexi.com" target="_blank" rel="noopener">dsflexi.com</a></li>
+                </ul>
+              </div>
+            </div>
+            <aside class="callout" aria-label="Response time">
+              <p class="callout__head">Response time</p>
+              <p class="callout__lead"><strong>Replies within 24–48 hours</strong>, Monday to Saturday.</p>
+              <p class="fineprint">For orders, include your order ID and the product name.</p>
+              <a class="btn" href="mailto:supportdsflexi@gmail.com">Email Me</a>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section" id="legal" data-nav="Legal">
+          <div class="head x-reveal">
+            <p class="head__eyebrow">Legal &amp; Policies</p>
+            <h2>The terms, in plain English.</h2>
+            <p class="head__sub">Last updated: 28 December 2026. Tap a policy to open it.</p>
+          </div>
+          <div class="x-policies x-reveal">
+            <details class="x-policy" id="privacy">
+              <summary>Privacy Policy</summary>
+              <div class="x-policy__body">
+                <p>Last updated: 28 December 2026. This policy explains how MY FLEXIFUNNELS CONSULTANCY, owned by Deshveer Singh (“we”, “us”), handles your personal data when you use dsflexi.com or buy our digital products.</p>
+                <h4>What we collect</h4>
+                <ul>
+                  <li>Your name and email address, when you buy a product, download a free product or email us.</li>
+                  <li>Your phone number, only if you choose to give it.</li>
+                  <li>Payment details are handled entirely by third-party payment gateways such as Gumroad, Razorpay, Cashfree, Instamojo and PayPal. We never see or store your card or bank details.</li>
+                </ul>
+                <h4>Why we use it</h4>
+                <ul>
+                  <li>To deliver the products you buy or download.</li>
+                  <li>To answer your support questions.</li>
+                  <li>To send occasional emails about new products or updates. Every email has an unsubscribe link, and you can opt out at any time.</li>
+                </ul>
+                <h4>Cookies and analytics</h4>
+                <p>Our site and our payment and store partners may use cookies and basic analytics to keep the site working and to understand how visitors use it, such as which pages are viewed. You can block or delete cookies in your browser settings; some features may then not work fully.</p>
+                <h4>We do not sell your data</h4>
+                <p>We never sell, rent or trade your personal data. We share it only with the service providers needed to run the business (such as payment gateways and email tools), or when the law requires it.</p>
+                <h4>How long we keep it</h4>
+                <p>We keep your data only as long as needed to deliver your products, provide support and meet legal, tax and accounting duties. After that, we delete it or make it anonymous.</p>
+                <h4>Your rights</h4>
+                <p>You can ask to see, correct or delete the personal data we hold about you, or withdraw your consent, by emailing <a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a>. We will reply within a reasonable time.</p>
+                <h4>Law</h4>
+                <p>We handle personal data in line with India’s Digital Personal Data Protection Act, 2023 and the Information Technology Act, 2000. This policy is governed by the laws of India, and any dispute falls under the jurisdiction of the courts of Bharatpur, Rajasthan.</p>
+                <h4>Contact</h4>
+                <p>Deshveer Singh, MY FLEXIFUNNELS CONSULTANCY, Bharatpur, Rajasthan, India · <a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a></p>
+              </div>
+            </details>
+
+            <details class="x-policy" id="terms">
+              <summary>Terms &amp; Conditions</summary>
+              <div class="x-policy__body">
+                <p>Last updated: 28 December 2026. These terms apply to dsflexi.com and to every course, ebook, planner, printable and consultancy service sold by MY FLEXIFUNNELS CONSULTANCY, owned by Deshveer Singh. By using the site or buying a product, you agree to them.</p>
+                <h4>Licence for personal use</h4>
+                <p>When you buy or download a product, you get a personal, non-transferable licence to use it for your own learning. You may not resell, redistribute, copy, share, upload or give away the files, and you may not share course logins with anyone else. Access may be removed if these rules are broken.</p>
+                <h4>Intellectual property</h4>
+                <p>All content, including text, videos, designs, ebooks, planners and course material, belongs to Deshveer Singh and is protected by copyright. Nothing may be reproduced without written permission.</p>
+                <h4>Accuracy of information</h4>
+                <p>We work to keep our content accurate and up to date, but we cannot guarantee that every detail is complete, current or free of errors. Information may change without notice.</p>
+                <h4>Accounts and payments</h4>
+                <p>Prices are shown in the store at the time of purchase. Payments are processed by third-party gateways such as Gumroad, Razorpay, Cashfree, Instamojo and PayPal, under their own terms. You are responsible for giving a correct email address and for keeping any login details private.</p>
+                <h4>Limitation of liability</h4>
+                <p>Our products are educational. To the extent the law allows, we are not liable for any indirect, incidental or consequential loss arising from your use of the site or products. Our total liability for any claim is limited to the amount you paid for the product concerned.</p>
+                <h4>Changes to these terms</h4>
+                <p>We may update these terms from time to time. The “Last updated” date shows when they last changed, and continuing to use the site means you accept the updated terms.</p>
+                <h4>Law and jurisdiction</h4>
+                <p>These terms are governed by the laws of India. Any dispute falls under the jurisdiction of the courts of Bharatpur, Rajasthan.</p>
+                <h4>Contact</h4>
+                <p><a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a></p>
+              </div>
+            </details>
+
+            <details class="x-policy" id="refund">
+              <summary>Refund &amp; Cancellation Policy</summary>
+              <div class="x-policy__body">
+                <p>Last updated: 28 December 2026. This policy covers purchases from MY FLEXIFUNNELS CONSULTANCY, owned by Deshveer Singh.</p>
+                <h4>Digital products</h4>
+                <p>Our products are digital and delivered instantly, so all sales are generally final.</p>
+                <h4>When we consider a refund</h4>
+                <p>We will consider a refund requested within 7 days of purchase only if:</p>
+                <ul>
+                  <li>the file is defective or cannot be opened, and we cannot fix it;</li>
+                  <li>the product was not delivered; or</li>
+                  <li>you were charged twice for the same product (duplicate payment).</li>
+                </ul>
+                <h4>How to ask</h4>
+                <p>Email your order ID and the reason to <a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a>. Approved refunds go back to your original payment method within 7–10 business days.</p>
+                <h4>Free products</h4>
+                <p>Free products carry no payment, so no refund applies.</p>
+                <h4>Consultancy sessions</h4>
+                <p>A consultancy session can be rescheduled if you give at least 24 hours’ notice by email.</p>
+                <h4>Law and jurisdiction</h4>
+                <p>This policy is governed by the laws of India. Any dispute falls under the jurisdiction of the courts of Bharatpur, Rajasthan.</p>
+              </div>
+            </details>
+
+            <details class="x-policy" id="shipping">
+              <summary>Shipping &amp; Delivery Policy</summary>
+              <div class="x-policy__body">
+                <p>Last updated: 28 December 2026. This policy covers products from MY FLEXIFUNNELS CONSULTANCY, owned by Deshveer Singh.</p>
+                <h4>No physical shipping</h4>
+                <p>All our products are digital. Nothing is shipped by post or courier.</p>
+                <h4>Delivery</h4>
+                <p>Access to your product, as a download link or course access, is sent to the email address you gave at checkout immediately after payment. In rare cases it can take up to 24 hours.</p>
+                <h4>Not received?</h4>
+                <p>Check your spam and promotions folders first. If it is still missing, email <a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a> with your order ID and the product name, and we will resend it.</p>
+                <h4>Law and jurisdiction</h4>
+                <p>This policy is governed by the laws of India. Any dispute falls under the jurisdiction of the courts of Bharatpur, Rajasthan.</p>
+              </div>
+            </details>
+
+            <details class="x-policy" id="disclaimer">
+              <summary>Disclaimer</summary>
+              <div class="x-policy__body">
+                <p>Last updated: 28 December 2026. This disclaimer applies to dsflexi.com and all content and products from MY FLEXIFUNNELS CONSULTANCY, owned by Deshveer Singh.</p>
+                <h4>Educational information only</h4>
+                <p>All courses, ebooks, blogs, videos and consultancy are for educational and informational purposes only.</p>
+                <h4>No guaranteed results</h4>
+                <p>Results depend on your own effort, skills, land, climate, market conditions and other factors outside our control. We make no guarantee of income, earnings, business results or crop yield.</p>
+                <h4>Spiritual content</h4>
+                <p>Spiritual and devotional guides, such as stotra and anushthan guides, are for devotional and educational purposes. They are not a substitute for professional medical, legal or financial advice.</p>
+                <h4>Affiliate disclosure</h4>
+                <p>Some links on this site or in our content may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>
+                <h4>Law and jurisdiction</h4>
+                <p>This disclaimer is governed by the laws of India. Any dispute falls under the jurisdiction of the courts of Bharatpur, Rajasthan. Questions: <a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a></p>
+              </div>
+            </details>
+
+            <details class="x-policy" id="contact-policy">
+              <summary>Contact Policy</summary>
+              <div class="x-policy__body">
+                <p>Last updated: 28 December 2026. How to reach MY FLEXIFUNNELS CONSULTANCY, owned by Deshveer Singh.</p>
+                <h4>How to reach us</h4>
+                <p>By email only: <a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a>.</p>
+                <h4>Support hours and response time</h4>
+                <p>We answer Monday to Saturday and reply within 24–48 hours. Emails sent on Sunday or public holidays are answered on the next working day.</p>
+                <h4>What to include</h4>
+                <ul>
+                  <li>Your order ID, for anything about a purchase.</li>
+                  <li>The product name.</li>
+                  <li>A short description of the question or problem, with screenshots if they help.</li>
+                </ul>
+                <h4>Respectful communication</h4>
+                <p>Please keep messages polite and respectful. We may stop replying to abusive, threatening or spam messages.</p>
+                <h4>Law and jurisdiction</h4>
+                <p>This policy is governed by the laws of India. Any dispute falls under the jurisdiction of the courts of Bharatpur, Rajasthan.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>© 2026 MY FLEXIFUNNELS CONSULTANCY · Deshveer Singh · <a class="link" href="mailto:supportdsflexi@gmail.com">supportdsflexi@gmail.com</a></p>
+        <p class="x-footlinks">
+          <a class="link" href="#privacy">Privacy Policy</a>
+          <a class="link" href="#terms">Terms &amp; Conditions</a>
+          <a class="link" href="#refund">Refund &amp; Cancellation</a>
+          <a class="link" href="#shipping">Shipping &amp; Delivery</a>
+          <a class="link" href="#disclaimer">Disclaimer</a>
+          <a class="link" href="#contact-policy">Contact Policy</a>
+        </p>
+        <nav aria-label="Back to sections" data-auto></nav>
+        <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"><span class="hark-mark"></span><span>built by hark</span></a>
+      </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/gh/deshveers/DS@main/hark.js"></script>
+    <script>
+      (function () {
+        var els = document.querySelectorAll(".x-reveal");
+        if (!("IntersectionObserver" in window)) {
+          els.forEach(function (el) { el.classList.add("is-in"); });
+        } else {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+            });
+          }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+          els.forEach(function (el) { io.observe(el); });
+        }
+        function openFromHash() {
+          var id = location.hash.slice(1);
+          if (!id) return;
+          var el = document.getElementById(id);
+          if (el && el.tagName === "DETAILS") {
+            el.open = true;
+            var wrap = el.closest(".x-reveal");
+            if (wrap) wrap.classList.add("is-in");
+            el.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        }
+        window.addEventListener("hashchange", openFromHash);
+        document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+          a.addEventListener("click", function () {
+            var t = document.getElementById(a.getAttribute("href").slice(1));
+            if (t && t.tagName === "DETAILS") setTimeout(openFromHash, 0);
+          });
+        });
+        openFromHash();
+      })();
+    </script>
+  </body>
+</html>
